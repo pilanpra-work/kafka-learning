@@ -1,0 +1,9 @@
+{
+  "sourceSystem": "GPWS",
+  "securityId": "MSFT",
+  "price": 498.10,
+  "currency": "USD",
+  "priceType": "INTRADAY",
+  "longShortIndicator": "LONG",
+  "eventTimestamp": "2026-07-17T14:06:00"
+}

@@ -1,0 +1,9 @@
+{
+  "sourceSystem": "GPWS",
+  "securityId": "TSLA",
+  "price": "not-a-number",
+  "currency": "USD",
+  "priceType": "INTRADAY",
+  "longShortIndicator": "LONG",
+  "eventTimestamp": "2026-07-17T14:07:00"
+}

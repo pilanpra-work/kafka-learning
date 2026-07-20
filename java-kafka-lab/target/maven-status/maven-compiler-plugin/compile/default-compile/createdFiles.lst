@@ -1,0 +1,4 @@
+com/example/kafka/PricingEvent.class
+com/example/kafka/PricingEventJsonUtil.class
+com/example/kafka/PricingEventProducer.class
+com/example/kafka/PricingEventConsumer.class
