@@ -1,0 +1,11 @@
+/workspaces/kafka-learning/springboot-kafka-lab/src/main/java/com/example/springkafka/SpringKafkaLabApplication.java
+/workspaces/kafka-learning/springboot-kafka-lab/src/main/java/com/example/springkafka/config/KafkaConsumerConfig.java
+/workspaces/kafka-learning/springboot-kafka-lab/src/main/java/com/example/springkafka/config/KafkaProducerConfig.java
+/workspaces/kafka-learning/springboot-kafka-lab/src/main/java/com/example/springkafka/controller/PricingEventController.java
+/workspaces/kafka-learning/springboot-kafka-lab/src/main/java/com/example/springkafka/model/ApiResponse.java
+/workspaces/kafka-learning/springboot-kafka-lab/src/main/java/com/example/springkafka/model/CdpPricingEventEntity.java
+/workspaces/kafka-learning/springboot-kafka-lab/src/main/java/com/example/springkafka/model/PricingEvent.java
+/workspaces/kafka-learning/springboot-kafka-lab/src/main/java/com/example/springkafka/repository/CdpPricingEventRepository.java
+/workspaces/kafka-learning/springboot-kafka-lab/src/main/java/com/example/springkafka/service/CdpPersistenceService.java
+/workspaces/kafka-learning/springboot-kafka-lab/src/main/java/com/example/springkafka/service/PricingEventConsumerService.java
+/workspaces/kafka-learning/springboot-kafka-lab/src/main/java/com/example/springkafka/service/PricingEventProducerService.java

@@ -131,5 +131,20 @@ You can explore the Java lab here:
 - java-kafka-lab/src/main/java/com/example/kafka/PricingEventProducer.java
 - java-kafka-lab/src/main/java/com/example/kafka/PricingEventConsumer.java
 
+## Step 3: Spring Boot Kafka Producer and Consumer
+Step 1 was the Kafka CLI lab.
+
+Step 2 was the plain Java Kafka lab.
+
+Step 3 is a Spring Boot Kafka lab with a REST endpoint for publishing pricing events and a Kafka listener for consuming them.
+
+This step now also includes PostgreSQL persistence so consumed events are stored in a CDP-like table.
+
+You can explore the Spring Boot lab here:
+- springboot-kafka-lab/README.md
+- springboot-kafka-lab/src/main/java/com/example/springkafka/controller/PricingEventController.java
+- springboot-kafka-lab/src/main/java/com/example/springkafka/service/PricingEventProducerService.java
+- springboot-kafka-lab/src/main/java/com/example/springkafka/service/PricingEventConsumerService.java
+
 ## Next steps
-Once you are comfortable with the Java producer and consumer basics, the next step can be a small Spring Boot Kafka application.
+Once you are comfortable with the Spring Boot Kafka basics, the next step can be adding PostgreSQL to persist consumed messages.
