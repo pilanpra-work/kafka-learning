@@ -101,7 +101,7 @@ You should see the producer publish the event and the @KafkaListener consume it.
 
 The consumer will also save the event into the PostgreSQL table named cdp_pricing_event.
 
-## Optional database check
+## database check
 You can inspect the stored rows with:
 
 ```bash
@@ -110,3 +110,5 @@ docker exec -it postgres psql -U postgres -d kafka_learning -c "SELECT * FROM cd
 
 ## Next step
 The next step can be to add a simple REST endpoint to read the stored CDP records back from PostgreSQL.
+
+
