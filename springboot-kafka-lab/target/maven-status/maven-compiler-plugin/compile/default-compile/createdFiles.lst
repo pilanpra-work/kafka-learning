@@ -1,4 +1,5 @@
 com/example/springkafka/repository/CdpPricingEventRepository.class
+com/example/springkafka/service/LivePricingFeedSimulatorService.class
 com/example/springkafka/model/PricingEvent.class
 com/example/springkafka/service/PricingEventProducerService.class
 com/example/springkafka/service/PricingEventConsumerService.class
@@ -9,3 +10,4 @@ com/example/springkafka/SpringKafkaLabApplication.class
 com/example/springkafka/model/CdpPricingEventEntity.class
 com/example/springkafka/model/ApiResponse.class
 com/example/springkafka/config/KafkaConsumerConfig.class
+com/example/springkafka/controller/LiveSimulatorController.class

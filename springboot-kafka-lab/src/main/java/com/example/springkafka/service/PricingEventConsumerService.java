@@ -25,10 +25,8 @@ public class PricingEventConsumerService {
 
         try {
             PricingEvent event = objectMapper.readValue(message, PricingEvent.class);
-            logger.info("CDP consumer received pricing event from Kafka");
-            logger.info("sourceSystem: {}", event.getSourceSystem());
-            logger.info("securityId: {}", event.getSecurityId());
-            logger.info("price: {}", event.getPrice());
+            logger.info("CDP consumer received pricing event from Kafka: sourceSystem={}, securityId={}, price={}",
+                    event.getSourceSystem(), event.getSecurityId(), event.getPrice());
             logger.info("currency: {}", event.getCurrency());
             logger.info("priceType: {}", event.getPriceType());
             logger.info("longShortIndicator: {}", event.getLongShortIndicator());

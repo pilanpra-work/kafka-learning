@@ -108,7 +108,60 @@ You can inspect the stored rows with:
 docker exec -it postgres psql -U postgres -d kafka_learning -c "SELECT * FROM cdp_pricing_event;"
 ```
 
+## Scheduled Live Feed Simulator
+This simulator represents PRISYM and GPWS sending live pricing events into Kafka. It is useful for learning how continuous data flows into the Kafka topic and how the existing Kafka consumer represents CDP receiving those events.
+
+This simulator is intentionally simple:
+- It does not use any external API
+- It does not use a database yet
+- It only publishes generated pricing events into the existing Kafka topic
+
+### Start Kafka and PostgreSQL from the repository root
+```bash
+docker compose up -d
+```
+
+### Go to the Spring Boot app
+```bash
+cd springboot-kafka-lab
+```
+
+### Run the app
+```bash
+mvn spring-boot:run
+```
+
+### Start the live simulator
+In another terminal:
+```bash
+curl -X POST http://localhost:8080/api/live-simulator/start
+```
+
+### Check simulator status
+```bash
+curl http://localhost:8080/api/live-simulator/status
+```
+
+### Publish one event manually
+```bash
+curl -X POST http://localhost:8080/api/live-simulator/publish-once
+```
+
+### Stop the simulator
+```bash
+curl -X POST http://localhost:8080/api/live-simulator/stop
+```
+
+### What to watch in the logs
+Watch the Spring Boot terminal to see:
+- the simulator generating events
+- the producer publishing events to Kafka
+- the consumer receiving events from Kafka
+
 ## Next step
 The next step can be to add a simple REST endpoint to read the stored CDP records back from PostgreSQL.
 
 
+
+
+## add status=final;in progress;pending;delivered, add condition to only publish final status to topics, change  

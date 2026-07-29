@@ -146,5 +146,16 @@ You can explore the Spring Boot lab here:
 - springboot-kafka-lab/src/main/java/com/example/springkafka/service/PricingEventProducerService.java
 - springboot-kafka-lab/src/main/java/com/example/springkafka/service/PricingEventConsumerService.java
 
+## Step 4: Scheduled Live Feed Simulator
+The scheduled simulator continuously generates PRISYM and GPWS-style pricing events and publishes them into Kafka, helping simulate a live feed into the CDP consumer.
+
+This step keeps the learning flow simple:
+- no external API
+- no database yet
+- no complex infrastructure
+- just a beginner-friendly simulator driving Kafka events in real time
+
+You can explore the simulator in the Spring Boot lab README and start it with the live simulator endpoints.
+
 ## Next steps
 Once you are comfortable with the Spring Boot Kafka basics, the next step can be adding PostgreSQL to persist consumed messages.
